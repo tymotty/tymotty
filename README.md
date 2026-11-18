@@ -42,8 +42,9 @@
 
 ### 📊 Estatísticas do GitHub
 
-<p align="left">
-  <img src="[https://streak-stats.demolab.com/?user=tymotty&theme=dark&hide_border=false&locale=pt_BR&date_format=j%20M[%20Y]](https://streak-stats.demolab.com/?user=tymotty&theme=dark&hide_border=false&locale=pt_BR&date_format=j%20M[%20Y]&v=2)" alt="GitHub Streak" height="165"/>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=tymotty&theme=dark&hide_border=false&locale=pt_BR&date_format=j%20M[%20Y]&v=2" alt="GitHub Streak" height="165"/>
 </p>
 
 ---

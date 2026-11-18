@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou Timóteo 👋</h1>
+<img width="621" height="242" alt="image" src="https://github.com/user-attachments/assets/5e56b5dd-b9b9-47f3-96e2-669ab37eefec" /><h1 align="center">Olá, eu sou Timóteo 👋</h1>
 
 <h3 align="center">Desenvolvedor(a) de Software | Entusiasta de Cibersegurança</h3>
 
@@ -43,7 +43,7 @@
 ### 📊 Estatísticas do GitHub
 
 <p align="left">
-  <img src="https://streak-stats.demolab.com/?user=tymotty&theme=dark&hide_border=false&locale=pt_BR&date_format=j%20M[%20Y]" alt="GitHub Streak" height="165"/>
+  <img src="[https://streak-stats.demolab.com/?user=tymotty&theme=dark&hide_border=false&locale=pt_BR&date_format=j%20M[%20Y]](https://streak-stats.demolab.com/?user=tymotty&theme=dark&hide_border=false&locale=pt_BR&date_format=j%20M[%20Y]&v=2)" alt="GitHub Streak" height="165"/>
 </p>
 
 ---

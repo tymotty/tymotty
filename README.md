@@ -44,7 +44,7 @@
 
 <!--Toda vez que der problema mudar a versão (v) v1 -> v2 -> v3  -->
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=tymotty&theme=dark&hide_border=false&locale=pt_BR&date_format=j%20M[%20Y]&v=5" alt="GitHub Streak" height="165"/>
+  <img src="https://streak-stats.demolab.com/?user=tymotty&theme=dark&hide_border=false&locale=pt_BR&date_format=j%20M[%20Y]&v=6" alt="GitHub Streak" height="165"/>
 </p>
 
 ---
